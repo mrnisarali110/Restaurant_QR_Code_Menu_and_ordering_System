@@ -8,7 +8,7 @@ import { useLocation } from 'wouter';
 import { useState } from 'react';
 
 export default function Checkout() {
-  const { total, clearCart } = useCart();
+  const { total, clearCart, saveOrder } = useCart();
   const [, setLocation] = useLocation();
   const [paymentMethod, setPaymentMethod] = useState('cash');
   const [isProcessing, setIsProcessing] = useState(false);
@@ -22,6 +22,7 @@ export default function Checkout() {
     setIsProcessing(true);
     // Simulate processing
     setTimeout(() => {
+      saveOrder(); // Save current items to lastOrder for receipt
       clearCart(); 
       setLocation('/confirmation');
     }, 1500);

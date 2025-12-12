@@ -12,12 +12,15 @@ interface CartContextType {
   clearCart: () => void;
   total: number;
   itemCount: number;
+  lastOrder: CartItem[];
+  saveOrder: () => void;
 }
 
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
 export function CartProvider({ children }: { children: ReactNode }) {
   const [items, setItems] = useState<CartItem[]>([]);
+  const [lastOrder, setLastOrder] = useState<CartItem[]>([]);
   const { toast } = useToast();
 
   const addToCart = (item: MenuItem) => {
@@ -48,13 +51,17 @@ export function CartProvider({ children }: { children: ReactNode }) {
     }).filter(i => i.quantity > 0));
   };
 
+  const saveOrder = () => {
+    setLastOrder([...items]);
+  };
+
   const clearCart = () => setItems([]);
 
   const total = items.reduce((sum, i) => sum + (i.price * i.quantity), 0);
   const itemCount = items.reduce((sum, i) => sum + i.quantity, 0);
 
   return (
-    <CartContext.Provider value={{ items, addToCart, removeFromCart, updateQuantity, clearCart, total, itemCount }}>
+    <CartContext.Provider value={{ items, addToCart, removeFromCart, updateQuantity, clearCart, total, itemCount, lastOrder, saveOrder }}>
       {children}
     </CartContext.Provider>
   );
