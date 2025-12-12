@@ -1,12 +1,9 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Button } from '@/components/ui/button';
-import { QrCode } from 'lucide-react';
+import { Scan, LayoutGrid } from 'lucide-react';
 import heroBg from '@assets/generated_images/blurred_warm_cafe_interior_background.png';
-// Using the uploaded logo - path will be handled by the import
-import klayLogo from '@assets/Klay-Original-Logo@300x-e1735569933275_1765582703041.png';
 import curtainTexture from '@assets/generated_images/realistic_velvet_theatre_curtains.png';
-import qrCodeImg from '@assets/generated_images/minimalist_qr_code_placeholder.png'; // Using generated placeholder or could be real QR
 
 interface CurtainRevealProps {
   onReveal: () => void;
@@ -14,91 +11,103 @@ interface CurtainRevealProps {
 }
 
 export function CurtainReveal({ onReveal, isRevealed }: CurtainRevealProps) {
+  const [startReveal, setStartReveal] = useState(false);
+
+  const handleScan = () => {
+    setStartReveal(true);
+    // Slight delay to allow content to fade before curtains move
+    setTimeout(() => {
+      onReveal();
+    }, 300);
+  };
+
   return (
     <AnimatePresence>
       {!isRevealed && (
         <motion.div 
-          className="fixed inset-0 z-50 flex items-center justify-center overflow-hidden bg-black"
+          className="fixed inset-0 z-50 flex items-center justify-center overflow-hidden bg-[#111111]"
           initial={{ opacity: 1 }}
-          exit={{ opacity: 0, transition: { delay: 2.0, duration: 1.0 } }} // Fade out container last
+          exit={{ opacity: 0, transition: { delay: 2.0, duration: 1.0 } }}
         >
           {/* Left Curtain */}
           <motion.div
-            className="absolute top-0 left-0 w-1/2 h-full z-20 flex justify-end overflow-hidden shadow-2xl"
-            style={{ 
-              backgroundImage: `url(${curtainTexture})`, 
-              backgroundSize: 'cover',
-              backgroundPosition: 'left center'
-            }}
+            className="absolute top-0 left-0 w-1/2 h-full z-20 flex justify-end overflow-hidden shadow-2xl bg-[#111111]"
             initial={{ x: 0 }}
-            exit={{ 
-              x: '-100%', 
-              transition: { 
-                duration: 2.5, // Slower animation
-                ease: [0.4, 0, 0.2, 1] // Ease-in-out cubic for natural feel
-              } 
+            animate={startReveal ? { x: '-100%' } : { x: 0 }}
+            transition={{ 
+              duration: 2.5,
+              ease: [0.4, 0, 0.2, 1],
+              delay: 0.2
             }}
           >
-             {/* Curtain Fold Shadow Overlay for realism */}
-             <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-transparent to-black/40 mix-blend-multiply pointer-events-none" />
+             {/* Subtle Texture Overlay */}
+             <div 
+               className="absolute inset-0 opacity-40 mix-blend-multiply"
+               style={{ 
+                 backgroundImage: `url(${curtainTexture})`, 
+                 backgroundSize: 'cover',
+                 backgroundPosition: 'left center'
+               }}
+             />
+             <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-transparent to-black/50 mix-blend-multiply pointer-events-none" />
           </motion.div>
 
           {/* Right Curtain */}
           <motion.div
-            className="absolute top-0 right-0 w-1/2 h-full z-20 flex justify-start overflow-hidden shadow-2xl"
-            style={{ 
-              backgroundImage: `url(${curtainTexture})`, 
-              backgroundSize: 'cover',
-              backgroundPosition: 'right center'
-            }}
+            className="absolute top-0 right-0 w-1/2 h-full z-20 flex justify-start overflow-hidden shadow-2xl bg-[#111111]"
             initial={{ x: 0 }}
-            exit={{ 
-              x: '100%', 
-              transition: { 
-                duration: 2.5, // Slower animation
-                ease: [0.4, 0, 0.2, 1] 
-              } 
+            animate={startReveal ? { x: '100%' } : { x: 0 }}
+            transition={{ 
+              duration: 2.5, 
+              ease: [0.4, 0, 0.2, 1],
+              delay: 0.2
             }}
           >
-            {/* Curtain Fold Shadow Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-l from-black/60 via-transparent to-black/40 mix-blend-multiply pointer-events-none" />
+            {/* Subtle Texture Overlay */}
+            <div 
+               className="absolute inset-0 opacity-40 mix-blend-multiply"
+               style={{ 
+                 backgroundImage: `url(${curtainTexture})`, 
+                 backgroundSize: 'cover',
+                 backgroundPosition: 'right center'
+               }}
+             />
+            <div className="absolute inset-0 bg-gradient-to-l from-black/80 via-transparent to-black/50 mix-blend-multiply pointer-events-none" />
           </motion.div>
 
-          {/* Content Layer (Above Curtains) */}
+          {/* Content Layer */}
           <motion.div 
-            className="relative z-30 flex flex-col items-center gap-8 p-6 text-center w-full max-w-md"
-            exit={{ opacity: 0, scale: 0.95, transition: { duration: 0.5 } }}
+            className="relative z-30 flex flex-col items-center justify-between h-full py-20 px-6 text-center w-full max-w-md"
+            initial={{ opacity: 1 }}
+            animate={startReveal ? { opacity: 0, scale: 0.95 } : { opacity: 1, scale: 1 }}
+            transition={{ duration: 0.4 }}
           >
-            {/* Logo Area */}
-            <div className="bg-white/90 p-6 rounded-3xl shadow-2xl backdrop-blur-sm mb-4">
-              <img 
-                src={klayLogo} 
-                alt="Cafe Klay Logo" 
-                className="w-48 h-auto object-contain"
-              />
+            <div className="flex-1 flex flex-col items-center justify-center gap-8">
+              {/* Icon */}
+              <div className="w-32 h-32 rounded-[2rem] border-2 border-[#C8A47E] text-[#C8A47E] flex items-center justify-center bg-transparent shadow-[0_0_15px_rgba(200,164,126,0.1)]">
+                <LayoutGrid className="w-16 h-16" strokeWidth={1.5} />
+              </div>
+
+              {/* Text */}
+              <div className="space-y-3">
+                <h1 className="text-4xl font-bold text-white tracking-wide">
+                  Cafe Klay
+                </h1>
+                <p className="text-white/50 text-sm font-light tracking-wide">
+                  Premium Dine-In Experience Awaits
+                </p>
+              </div>
             </div>
 
-            {/* QR Code Section */}
-            <div className="bg-white p-4 rounded-xl shadow-xl border-4 border-white transform rotate-2 hover:rotate-0 transition-transform duration-500">
-               <img 
-                src={qrCodeImg} 
-                alt="Scan QR Code" 
-                className="w-48 h-48 md:w-64 md:h-64 object-cover rounded-lg"
-              />
-            </div>
-            
-            <div className="space-y-4 flex flex-col items-center">
-              <h1 className="text-4xl md:text-5xl font-serif text-white drop-shadow-md tracking-wide">
-                Scan Me
-              </h1>
-              
+            {/* Bottom Button */}
+            <div className="w-full">
               <Button 
                 size="lg" 
-                onClick={onReveal}
-                className="bg-white text-black hover:bg-gray-100 font-serif text-xl px-12 py-8 h-auto rounded-full shadow-[0_0_40px_rgba(255,255,255,0.3)] transition-all hover:scale-105 active:scale-95 group border-2 border-white/50"
+                onClick={handleScan}
+                className="w-full bg-[#C8A47E] hover:bg-[#B08D65] text-white font-semibold text-lg py-8 rounded-2xl shadow-lg transition-transform active:scale-95 flex items-center justify-center gap-3"
               >
-                <QrCode className="mr-3 w-6 h-6 group-hover:rotate-12 transition-transform" />
-                Tap to Open
+                <Scan className="w-6 h-6" />
+                <span>Scan Me</span>
               </Button>
             </div>
           </motion.div>
