@@ -1,0 +1,191 @@
+SOUPS
+01. Chicken Cream of Mushroom Soup
+790
+02. Smoky Tomato Basil Soup
+725
+03. Sizzle & Sour Soup
+750
+SALADS
+01. Quinoa Salad
+1490
+02. Caesar Salad
+1350
+03. Mint Pesto Salad
+1,450
+04. Grilled Jumbo Prawn Salad
+1690
+APPETIZERS
+01. Wasabi Prawns
+2290
+Succulent prawns delicately infused with wasabi sauce
+02. Dynamite Prawns
+1590
+Spice your palate with our dynamite prawns in fiery dynamite sauce.
+03. Crispy Chili Prawns
+1750
+Tender prawns coated in a light crunchy batter and tossed in a bold, spicy chili sauce.
+04. Fire Shrimp Skewers
+1850
+Grilled shrimp skewers marinated in aromatic herbs and spices.
+06. Calamari Filtrous
+1490
+Crispy Calamari, paired with a Habanero Sauce.
+07. Fish N Chips
+1790
+Red snapper fish coated in a crispy batter. Served with tartar sauce.
+08. Crab Gratin
+1390
+Crab meat nestled atop a bed of spinach and accompanied by garlic bread.
+09. Crab Stuffed Mushroom
+1490
+Fresh mushrooms generously filled with a creamy crab mixture.
+10. Trio Of Bruschetta
+1,650
+Tender chicken, savory beef and vibrant vegetable bruschetta. Each bite is topped with fresh ingredients and herbs.
+11.Honey Paprika Wings
+1090
+Fried to crispy perfection and glazed with our honey paprika sauce.
+12. Chipotle Wings
+1290
+Smoky heat and savory goodness with our Chipotle Wings, offering a delightful kick that's both spicy and sweet
+13. Chicken Strips
+1290
+Savor the perfect balance of crunch and tenderness with our Crispy Chicken. Ideal for dipping in honey mustard sauce.
+14. Dynamite Chicken
+1450
+Tender chicken chunks coated in fiery dynamite sauce.
+15. Habanero Butter Chicken
+1350
+Crispy fried chicken in a buttery glaze, and coated in a tangy mix of Tabasco and habanero sauces.
+16. Chipotle Chicken Bombs
+1390
+Tender chicken meat bombs blended with smoky chipotle
+17.Korean Fried Chicken
+1,450
+Its irresistibly crispy and tender, deep-fried for extra crunch and coated in a spicy-sweet Korean sauce.
+18. Mexican Loaded Potato
+1450
+Fried potatoes piled high with Mexican salsa.
+19. Cheesy Fries
+890
+Golden crispy fries are generously smothered in a rich cheese sauce.
+20. Roasted Potato with Bravas Sauce
+750
+Roasted Potatoes served with our signature bravas sauce.
+21. Stuffed Mushroom
+1,350
+Filled with a blend of Bell peppers & creamy mixture.
+22. Lotus Root Fries (V)
+650
+Crispy & unique, thinly sliced and fried to golden perfection. Served with dipping sauce.
+23. Creamy Artichoke Dip (V)
+1650
+A delectable blend of artichoke hearts, cheese and aromatic herbs. Perfect for dipping with freshly baked buns.
+24. Hummus with Pita Chips (V)
+890
+A creamy and versatile dip originating from the Middle East. Served with pita chips.
+25. Grilled Beef Tacos
+1690
+Smoky flavor of tender beef grilled to perfection and nestled in warm soft tortillas.
+26. Birria Tacos
+1690
+Tender, slow-braised beef marinated in a rich blend of chiles and spices, served in soft tortillas.
+27. Chicken Fajita Tacos
+1550
+Grilled chicken strips seasoned with fajita spices topped with sour cream
+PIZZAS
+01. Margarita Pizza
+1350 / 1690
+Oven-fired crust topped with tangy tomato sauce, mozzarella, and basil leaves.
+02. Chicken Fajita Pizza
+1490 / 1890
+Thin crust topped with black olives, onions, bell peppers & chicken.
+03. Briyanka Pizza
+2190
+Featuring succulent prawns and calamari paired with mushrooms, melted mozzarella, and a blend of rich cheeses.
+04. Buffalo Pizza
+1450/ 1890
+A thin crust topped with marinara sauce, jalapenos, mushrooms, rocket leaves & chicken. Drizzled with buffalo dressing.
+05. Sundried Tomato Pizza
+1550 / 1890
+Topped with red bell pepper, yellow capsicum, capers, jalapeno, black olives & chicken. Finished with sun-dried tomatoes.
+06. Beef Pepperoni Pizza
+1550 / 1950
+Topped with pepperoni, melted mozzarella, and blend of marinara sauce.
+07. Turkey Bacon Pizza
+1550 / 2150
+Topped with turkey bacon, cheese, rocket leaves, jalapenos & black olives.
+08. Chicken Caesar Pizza
+1790 / 2550
+Twist on the classic Caesar salad, featuring chicken, anchovy & cheese.
+09. Beef Steak Pizza
+1550 / 1950
+Topped with jalapenos, black olives, cheese, onions, fresh basil, rocket leaves, all crowned with beef undercut.
+10. Beef Mince Pizza
+1650 / 2190
+A thin crust topped with our signature sauce, cheese, jalapenos, olives, bell peppers.
+BURGERS & SANDWICHES
+01. Grilled Chicken Jalapeno Burger
+1550
+Chicken patty, jalapenos with iceberg, tomato slices, onion & assorted cheese.
+02. Classic Beef Cheese Burger
+1690
+A beef patty topped with iceberg lettuce, tomato slices, onion and melted cheddar cheese.
+03. Bykea Heart Beef Burger
+1750
+Adorned with onion slices, pickled cucumber, and peppery rocket leaves. Topped with cheese slices & mayonnaise.
+04. Roasted Mushroom Beef Burger
+1650
+Beef patty nestled between soft buns and topped with Gouda cheese, roasted mushrooms & our signature sauce.
+05. Jal Double Beef Burger
+1890
+Featuring Double beef patties, signature sauce and a double dose of cheese slices.
+06. Thai Chicken Sandwich
+1750
+Open-faced ciabatta bread. Topped with assorted vegetable with a blend of Gouda & mozzarella cheese.
+07. Club Sandwich
+1650
+Layers of chicken, fresh lettuce and juicy tomatoes sandwiched between toasted bread.
+08. Chimichurri Beef Sandwich
+1850
+Open-faced french bread layered with Beef and Chimichurri sauce with a colorful array of bell peppers. Finished with Gouda, mozzarella, and cheddar cheese.
+9. Chipotle Crispy Burger
+1490
+Crispy chicken fillet topped with zesty chipotle mayo.
+10. Chipotle Beef Burger
+1750
+Flame-grilled beef patty infused with smoky chipotle peppers and spices.
+11. Croissant Chicken Sandwich
+1550
+A buttery, flaky croissant filled with tender grilled chicken and scrambled eggs.
+12. Croissant Beef Sandwich
+1750
+A buttery fresh croissant filled with tender grilled beef and crispy turkey bacon.
+PASTAS
+01. Mac N Cheese
+1590
+Macaroni smothered in cheese sauce, topped with crispy turkey bacon.
+02. Tornado Pasta
+1790
+Fettuccine pasta twirled in creamy red sauce.Topped with chicken, olives and Parmesan cheese.
+03. Fettuccine Alfredo Pasta
+1790
+Fettuccine pasta smothered in a rich and creamy Alfredo sauce, crafted with butter, Parmesan cheese, cream and chicken.
+04. Rigatoni Pasta with Chicken/Seafood
+1850 / 2050
+Rigatoni pasta coated in a red sauce, accompanied by Chicken or Prawns.
+05. Linguine Seafood Pasta
+1850
+Calamari and Prawns with linguine pasta, cherry tomatoes, & celery, all tossed in a olive oil and lemon juice dressing.
+06. Salmon Pasta with Sun-Dried Tomato
+2850
+Salmon fish paired with creamy sauce and sun-dried tomatoes. Tossed with al dente pasta and finished with Parmesan cheese.
+7. Creamy Prawns Linguine
+1850
+Succulent prawns sautéed in infused cream sauce. Served over linguine pasta.
+8. Meat-ball pasta
+1790
+Tender beef meatballs simmered in a rich marinara sauce with blend of four cheese, served over rigatoni pasta.
+9. Parmesan Chicken
+2390
+Tender beef meatballs simmered in a rich marinara sauce with blend of four cheese, served over rigatoni pasta.

@@ -40,7 +40,7 @@ export function CartSheet() {
                 </div>
                 <span>View Order</span>
                 <span className="bg-background/20 px-2 py-1 rounded text-sm ml-2">
-                  ${total.toFixed(2)}
+                  Rs. {total.toFixed(0)}
                 </span>
               </Button>
             </SheetTrigger>
@@ -68,7 +68,7 @@ export function CartSheet() {
                   </div>
                   <div className="flex-1 space-y-1">
                     <h4 className="font-medium font-serif">{item.name}</h4>
-                    <p className="text-primary font-semibold">${(item.price * item.quantity).toFixed(2)}</p>
+                    <p className="text-primary font-semibold">Rs. {(item.price * item.quantity).toFixed(0)}</p>
                     
                     <div className="flex items-center gap-3 mt-2">
                       <div className="flex items-center border border-border rounded-full p-1">
@@ -111,15 +111,15 @@ export function CartSheet() {
             <div className="space-y-2 text-sm">
               <div className="flex justify-between text-muted-foreground">
                 <span>Subtotal</span>
-                <span>${total.toFixed(2)}</span>
+                <span>Rs. {total.toFixed(0)}</span>
               </div>
               <div className="flex justify-between text-muted-foreground">
                 <span>Service Fee (5%)</span>
-                <span>${(total * 0.05).toFixed(2)}</span>
+                <span>Rs. {(total * 0.05).toFixed(0)}</span>
               </div>
               <div className="flex justify-between font-serif text-xl font-medium pt-2 border-t border-border">
                 <span>Total</span>
-                <span>${(total * 1.05).toFixed(2)}</span>
+                <span>Rs. {(total * 1.05).toFixed(0)}</span>
               </div>
             </div>
             

@@ -9,9 +9,9 @@ import { motion } from 'framer-motion';
 
 export function MenuGrid() {
   const { addToCart } = useCart();
-  const [activeTab, setActiveTab] = useState('Breakfast');
+  const [activeTab, setActiveTab] = useState('SOUPS');
 
-  const categories = ['Breakfast', 'Mains', 'Beverages', 'Desserts'];
+  const categories = ['SOUPS', 'SALADS', 'APPETIZERS', 'PIZZAS', 'BURGERS & SANDWICHES', 'PASTAS'];
 
   const container = {
     hidden: { opacity: 0 },
@@ -30,14 +30,14 @@ export function MenuGrid() {
 
   return (
     <div className="w-full max-w-5xl mx-auto pb-24">
-      <Tabs defaultValue="Breakfast" className="w-full" onValueChange={setActiveTab}>
+      <Tabs defaultValue="SOUPS" className="w-full" onValueChange={setActiveTab}>
         <div className="sticky top-16 z-30 bg-background/80 backdrop-blur-md py-4 -mx-4 px-4 mb-6 border-b border-border/50">
           <TabsList className="w-full justify-start h-auto p-0 bg-transparent gap-2 overflow-x-auto flex-nowrap hide-scrollbar">
             {categories.map((cat) => (
               <TabsTrigger 
                 key={cat} 
                 value={cat}
-                className="rounded-full px-6 py-2 border border-border data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:border-primary transition-all font-serif"
+                className="rounded-full px-6 py-2 border border-border data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:border-primary transition-all font-serif whitespace-nowrap"
               >
                 {cat}
               </TabsTrigger>
@@ -70,7 +70,7 @@ export function MenuGrid() {
                       <div className="flex justify-between items-start gap-2 mb-2">
                         <h3 className="font-serif text-xl font-medium text-foreground">{item.name}</h3>
                         <span className="font-serif text-lg font-semibold text-primary whitespace-nowrap">
-                          ${item.price.toFixed(2)}
+                          Rs. {item.price}
                         </span>
                       </div>
                       <p className="text-muted-foreground text-sm leading-relaxed">
