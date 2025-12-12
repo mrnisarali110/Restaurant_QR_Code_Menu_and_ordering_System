@@ -35,8 +35,8 @@ export function CurtainReveal({ onReveal, isRevealed }: CurtainRevealProps) {
             initial={{ x: 0 }}
             animate={startReveal ? { x: '-100%' } : { x: 0 }}
             transition={{ 
-              duration: 2.5,
-              ease: [0.4, 0, 0.2, 1],
+              duration: 3.5, // Increased duration for slower realistic movement
+              ease: [0.37, 0, 0.63, 1], // Custom cubic-bezier for heavier feel
               delay: 0.2
             }}
           >
@@ -58,8 +58,8 @@ export function CurtainReveal({ onReveal, isRevealed }: CurtainRevealProps) {
             initial={{ x: 0 }}
             animate={startReveal ? { x: '100%' } : { x: 0 }}
             transition={{ 
-              duration: 2.5, 
-              ease: [0.4, 0, 0.2, 1],
+              duration: 3.5, // Increased duration for slower realistic movement
+              ease: [0.37, 0, 0.63, 1], // Custom cubic-bezier for heavier feel
               delay: 0.2
             }}
           >

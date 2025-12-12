@@ -32,12 +32,12 @@ export function MenuGrid() {
     <div className="w-full max-w-5xl mx-auto pb-24">
       <Tabs defaultValue="SOUPS" className="w-full" onValueChange={setActiveTab}>
         <div className="sticky top-16 z-30 bg-background/80 backdrop-blur-md py-4 -mx-4 px-4 mb-6 border-b border-border/50">
-          <TabsList className="w-full justify-start h-auto p-0 bg-transparent gap-2 overflow-x-auto flex-nowrap hide-scrollbar">
+          <TabsList className="w-full justify-start h-auto p-0 bg-transparent gap-3 overflow-x-auto flex-nowrap hide-scrollbar">
             {categories.map((cat) => (
               <TabsTrigger 
                 key={cat} 
                 value={cat}
-                className="rounded-full px-6 py-2 border border-border data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:border-primary transition-all font-serif whitespace-nowrap"
+                className="rounded-full px-8 py-3 text-lg border border-border data-[state=active]:bg-primary data-[state=active]:text-primary-foreground data-[state=active]:border-primary transition-all font-serif whitespace-nowrap"
               >
                 {cat}
               </TabsTrigger>

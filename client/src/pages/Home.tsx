@@ -24,18 +24,18 @@ export default function Home() {
       {/* Main Content Area */}
       <div className={`transition-opacity duration-1000 ${isRevealed ? 'opacity-100' : 'opacity-0'}`}>
         {/* Header */}
-        <header className="sticky top-0 z-20 bg-background/80 backdrop-blur-md border-b border-border/50 px-6 py-4 flex justify-between items-center">
+        <header className="sticky top-0 z-20 bg-background/80 backdrop-blur-md border-b border-border/50 px-6 py-4 flex justify-center items-center">
           <h1 className="text-2xl font-serif text-foreground">Cafe Klay</h1>
           {/* Cart trigger is handled by CartSheet's floating button, but we can have a profile/menu icon here if needed */}
         </header>
 
         {/* Hero Section (Small) */}
-        <div className="relative h-48 md:h-64 overflow-hidden">
+        <div className="relative h-24 md:h-32 overflow-hidden">
           <img src={heroBg} alt="Hero" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
-            <h2 className="text-3xl md:text-5xl font-serif text-white text-center px-4 leading-tight">
+            <h2 className="text-xl md:text-2xl font-serif text-white text-center px-4 leading-tight">
               Premium Dine-In<br/>
-              <span className="text-lg md:text-xl font-sans font-light tracking-widest mt-2 block opacity-90">EXPERIENCE</span>
+              <span className="text-sm md:text-base font-sans font-light tracking-widest mt-1 block opacity-90">EXPERIENCE</span>
             </h2>
           </div>
         </div>
