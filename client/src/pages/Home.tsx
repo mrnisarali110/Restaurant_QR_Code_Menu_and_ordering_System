@@ -26,7 +26,6 @@ export default function Home() {
         {/* Header */}
         <header className="sticky top-0 z-20 bg-background/80 backdrop-blur-md border-b border-border/50 px-6 py-4 flex justify-center items-center">
           <h1 className="text-2xl font-serif text-foreground">Cafe Klay</h1>
-          {/* Cart trigger is handled by CartSheet's floating button, but we can have a profile/menu icon here if needed */}
         </header>
 
         {/* Hero Section (Small) */}
